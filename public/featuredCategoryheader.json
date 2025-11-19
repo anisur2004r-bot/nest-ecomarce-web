@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Cake & Milk",
+    "items": "26 items",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-13.png",
+    "bg": "bg-green-50"
+  },
+  {
+    "id": 2,
+    "name": "Coffees & Teas",
+    "items": "89 items",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-14.png",
+    "bg": "bg-pink-50"
+  },
+  {
+    "id": 3,
+    "name": "Pet Foods",
+    "items": "72 items",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-10.png",
+    "bg": "bg-yellow-50"
+  },
+  {
+    "id": 4,
+    "name": "Vegetables",
+    "items": "57 items",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/shop/cat-1.png",
+    "bg": "bg-pink-50"
+  }
+]

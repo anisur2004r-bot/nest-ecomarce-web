@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": 1,
+    "name": "Best Prices & Offers",
+    "slug": "best-prices-offers",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-1.svg",
+    "alt": "Best prices and discount",
+    "read_more": "/categories/best-prices-offers"
+  },
+  {
+    "id": 2,
+    "name": "Wide Assortment",
+    "slug": "wide-assortment",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-2.svg",
+    "alt": "Wide assortment products",
+    "read_more": "/categories/wide-assortment"
+  },
+  {
+    "id": 3,
+    "name": "Free Delivery",
+    "slug": "free-delivery",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-3.svg",
+    "alt": "Free home delivery",
+    "read_more": "/categories/free-delivery"
+  },
+  {
+    "id": 4,
+    "name": "Easy Returns",
+    "slug": "easy-returns",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-4.svg",
+    "alt": "Easy returns policy",
+    "read_more": "/categories/easy-returns"
+  },
+  {
+    "id": 5,
+    "name": "100% Satisfaction",
+    "slug": "100-percent-satisfaction",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-5.svg",
+    "alt": "Customer satisfaction",
+    "read_more": "/categories/100-percent-satisfaction"
+  },
+  {
+    "id": 6,
+    "name": "Great Daily Deal",
+    "slug": "great-daily-deal",
+    "short_description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/icon-6.svg",
+    "alt": "Great daily deal",
+    "read_more": "/categories/great-daily-deal"
+  }
+]

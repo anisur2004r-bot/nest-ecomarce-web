@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Milks & Dairies",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-1.svg"
+  },
+  {
+    "id": 2,
+    "name": "Clothing",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-2.svg"
+  },
+  {
+    "id": 3,
+    "name": "Pet Foods",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-3.svg"
+  },
+  {
+    "id": 4,
+    "name": "Baking material",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-4.svg"
+  },
+  {
+    "id": 5,
+    "name": "Fresh Fruit",
+    "image": "https://nest-frontend-v6.vercel.app/assets/imgs/theme/icons/category-5.svg"
+  }
+]
